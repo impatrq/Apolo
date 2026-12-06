@@ -1,0 +1,888 @@
+\documentclass[12pt,a4paper]{article}
+
+% ---------------- PAQUETES ----------------
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{titlesec}
+\usepackage[
+    hidelinks,
+    bookmarks=true,
+    bookmarksopen=true
+]{hyperref}
+\usepackage{natbib} % to cite references by surname and year
+\usepackage{graphicx}
+\pagestyle{empty}
+\usepackage{amsmath}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{pdflscape}
+\pagestyle{empty}
+
+% Oculta titulo automatico de tableofcontents
+\renewcommand{\contentsname}{}
+
+% ---------------- ESTILO TITULOS ----------------
+\titleformat{\section}
+{\Huge\bfseries}
+{\thesection.}{1em}{}
+
+\titleformat{\subsection}
+{\LARGE}
+{\thesubsection.}{1em}{}
+
+\begin{document}
+
+% =================================================
+% PORTADA
+% =================================================
+\begin{titlepage}
+    \centering
+
+    \vspace*{2cm}
+
+    {\Large EEST N°7 ``T.R.Q.''\par}
+    \vspace{0.2cm}
+    {\large IMPA\par}
+
+    \vspace{2.5cm} 
+    {\fontsize{34}{40}\selectfont\bfseries Carpeta de Campo\par}
+    \vspace{0.5cm}
+    \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.2\linewidth]{LogoApoloRedux.png}
+        \end{figure} 
+    {\Large Proyecto Apolo\par}
+    \vspace{0.3cm}
+    {\large Prótesis Mioeléctrica de Miembro Superior\par}
+
+    \vfill
+
+    \begin{flushleft}
+        \large
+        \textbf{Integrantes:}\\
+        Renzo Erbino\\
+        Mariano Espandrio\\
+        Matias Gonzalez Paurailly\\
+        Mateo Keller\\
+
+        \vspace{0.8cm}
+
+        \textbf{Curso:} 7° Año\\
+        \textbf{División:} 2°\\
+        \textbf{Comisión:} C\\
+        \textbf{Grupo:} 4\\
+
+        \vspace{0.8cm}
+
+    \end{flushleft}
+
+    \vfill
+
+    {\large Año lectivo 2026\par}
+
+\end{titlepage}
+
+% =================================================
+% PAGINA INDICE
+% =================================================
+\newpage
+
+\tableofcontents
+
+% =================================================
+% CONTENIDO
+% =================================================
+\section{Informe de avance}
+
+\subsection{Marzo}
+Durante marzo se inició la planificación del proyecto Apolo,
+definiendo objetivos, alcance y tecnologías a utilizar. Ademas, hicimos el Anteproyecto donde entre otras cosas, definimos los materiales que necesitaremos a la hora de llevar a cabo el proyecto.
+\subsection{Abril}
+\begin{enumerate}
+    \item [21/04] \begin{itemize}
+    \item Investigación sobre amplificador y filtro a utilizar: Al haber investigado sobre las señales mioeléctricas, llegamos a la conclusión que necesitábamos que hubiera una etapa de amplificación y filtrado previas a que la señal fuera enviada a la raspberry-pi pico. Por esto, utilizaremos el circuito integrado de un amplificador por instrumentación (AD620), que se especializa en las señales débiles debido a su capacidad de alta ganancia ajustable e impedancia. En cuanto al filtro, se va a utilizar un circuito integrado (TL084) que cuenta con 4 amplificadores operacionales, lo que nos sirve para utilizar tanto un filtro pasa bajos y pasa altos.
+    \item Inicio de creación del logo de Apolo: Se empezó descargando aplicaciones como Inkscape para poder crear el logo del proyecto. 
+    \item Desarrollo del código referente al sensado y movimiento de la prótesis: Se creó una base útil para sensar electrodos (utilizando un ADC) y para generar salidas de PWM.
+    \end{itemize}
+    \item [22/04] \begin{itemize}
+    \item Creación de prototipos del logo: A continuación los primeros prototipos de este: 
+    \begin{figure}[H]
+    \centering
+
+    \begin{minipage}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{1.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{2.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{3.png}
+    \end{minipage}
+    \end{figure}
+    \end{itemize}
+    \item [24/04] \begin{itemize}
+        \item Inicialización de historias de usuario: Se crearon las primeras 10 historias de usuario.
+        \item Búsqueda de referencias y consultas a universidades: Se consultó a universidades que probablemente hayan trabajado en un proyecto similar al nuestro para saber si necesitábamos una técnica o metodología de desarrollo en específico. Desafortunadamente, no hubo suerte y ninguna universidad estaba en proceso de desarrollo de un proyecto como el nuestro.
+    \end{itemize}
+    \item [28/04] \begin{itemize}
+        \item Seguimiento de historias de usuario: Se crearon las historias de usuario desde la HU021 hasta la HU030
+        \item Creación del Gmail del proyecto: Se abrió una cuenta de Gmail para las redes sociales del proyecto.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.3\linewidth]{4.png}
+        \end{figure}
+    \end{itemize}
+    \item [29/04] \begin{itemize}
+        \item Creación de las cuentas en redes sociales del proyecto: Se inició una cuenta en las siguientes aplicaciones: Instagram, TikTok y LinkedIn
+        \begin{figure}[H]
+    \centering
+
+    \begin{minipage}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{5.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{6.png}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.25\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{7.png}
+    \end{minipage}
+    \end{figure}
+    \end{itemize}
+    \item [30/04] \begin{itemize}
+        \item Investigación y programación de los diferentes modos de funcionamiento de la prótesis para adaptarla a distintas actividades y necesidades del usuario.
+        \item Inicialización del desarrollo de los circuitos de amplificación y filtrados: Se instaló la aplicación KiCad para la creación de las etapas de amplificación y filtrado.
+        \item Contacto con universidades / posibles proveedores: Se envió un mail informativo a FIUBA para que nos apoyase en los posibles materiales necesitados para la prótesis.
+        \item Seguimiento de historias de usuario: Se hicieron las historias de usuario desde la HU011 hasta la HU020, y desde la HU030 hasta la HU033
+        \item Modelado 3D del brazo y estudio de anatomía: Se intentó hacer un modelo 3D del brazo, pero fue descartado por una cuestión de diseño, por lo que se estudió la anatomía del brazo para poder hacer un modelo más acorde al brazo humano.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{8.png}
+        \end{figure}
+    \end{itemize}
+    \end{enumerate}
+
+\subsection{Mayo}
+\begin{enumerate}
+    \item [05/05] \begin{itemize}
+        \item Búsqueda de sponsors: Nos contactamos con Elemon, Electrocomponentes y Syc en busca de apoyo a nuestro proyecto con materiales necesitados para el desarrollo de este. 
+        \item Investigación de plantillas para publicaciones en redes sociales: Se buscaron ejemplos de plantillas en base a colores de tonos azules claros/verdosos. Seleccionamos los que más llamaron la atención y los adjunto aquí:
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.28\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{9.png}
+            \end{minipage}
+            \begin{minipage}{0.25\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{10.png}
+            \end{minipage}
+            \end{figure}
+        \item Prueba de código: Se puso a prueba si funciona el código que se estuvo desarrollando, es decir, si cumple con las funciones que tiene que cumplir.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{11.png}
+        \end{figure}
+    \end{itemize}
+    \item [06/05] \begin{itemize}
+        \item Buscar referencias de proyectos de prótesis: Buscar proyectos open source de prótesis de brazo ya terminadas, idealmente consiguiendo el modelo 3D para tener una idea de cómo hacer el nuestro. 
+        \item Más desarrollo de historias de usuario: Desarrollo de historias de usuario desde la HU033 hasta la HU050.
+        \item Finalización del logo: 
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.4\linewidth]{12.png}
+        \end{figure}
+    \end{itemize}
+    \item [07/05] \begin {itemize}
+        \item Hablar con Jacqueline de cooperadora respecto a los materiales: Los componentes fueron comprados sin complicaciones. 
+        \item Desarrollo de presentación del proyecto 
+    \end{itemize}
+    \item [14/05] \begin{itemize}
+        \item Investigación de cómo modelar dedos móviles
+        \item Contactarnos con cooperadora para pedir materiales faltantes
+        \item Investigación sobre el ADS 1115
+    \end{itemize}
+    \item [19/05] \begin{itemize}
+    \item Prueba de funcionamiento de servomotores: Probamos los servos comprados por separado y todos funcionan.
+    \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.4\linewidth]{13.png}
+        \end{figure}
+    \end{itemize}
+    \item [20/05] \begin{itemize}
+      \item Modelado de articulaciones de dedos: Se realizó el modelo de las articulaciones de los dedos para el funcionamiento de estos.
+      \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.4\linewidth]{14.png}
+        \end{figure}  
+    \end{itemize}
+    \item [26/05] \begin{itemize}
+    \item Uso de KiCad para crear el esquemático de la fase de amplificación y filtrado.
+    \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{15.png}
+        \end{figure}  
+    \end{itemize}
+\end{enumerate}
+
+\subsection{Junio}
+
+\begin{enumerate}
+    \item [] \begin{itemize}
+        \item Corrección de modelado de dedos: Los modelos anteriores estaban hechos en blender, pero decidimos cambiar AutoCad por su mayor facilidad en mantener la precisión y el nivel de familiaridad.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{16.png}
+        \end{figure}  
+    \end{itemize}
+    \item [06/06] \begin{itemize}
+        \item Corrección en el modelo de los dedos: los modelos anteriores eran huecos y al no poder encontrar la solución fueron rehechos.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.4\linewidth]{17.png}
+        \end{figure}  
+    \end{itemize}
+    \item [09/06] \begin{itemize}
+        \item Creación y publicación de una historia de Instagram y tiktok presentándonos.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.45\linewidth]{18.png}
+        \end{figure}  
+    \end{itemize}
+    \item [16/06] \begin{itemize}
+        \item Desarrollo del circuito esquemático en las etapas de filtrado y amplificación. Con la amplificación primero y utilizando un filtro pasa banda en la etapa de filtrado.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{19.png}
+        \end{figure}  
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{20.png}
+        \end{figure}
+        \item Realizar el cambio de circuito esquemático a PCB: asignar huellas a las resistencias, integrados, capacitancias y hacer manualmente las conexiones entre los componentes. 
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{21.png}
+        \end{figure}  
+    \end{itemize}
+    \item [23/06] \begin{itemize}
+        \item Se desarrollaron varias plantillas para utilizar en una futura presentación
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{22.png}
+        \end{figure} 
+        \item Realización de esquemático de salida de la pico
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{23.png}
+        \end{figure}  
+    \end{itemize}
+    \item [24/06] \begin{itemize}
+        \item Continuación del PCB: se agregó la Raspberry pi-pico y el ADS, creando manualmente las huellas. 
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{24.png}
+        \end{figure}  
+    \end{itemize}     
+\end{enumerate}
+    
+\subsection{Julio}
+
+\begin{enumerate}
+    \item [13/07] \begin{itemize}
+        \item Se ajustó el modelo de los dedos para tener en cuenta la precisión de la impresora y se configuró la aplicación a utilizar.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{25.png}
+        \end{figure}  
+    \end{itemize}
+     \item [14/07] \begin{itemize}
+        \item Creación de la etapa de los servos en el PCB
+              \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.6\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{26.png}
+            \end{minipage}
+            \begin{minipage}{0.35\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{27.png}
+            \end{minipage}
+            \end{figure}
+    \end{itemize}
+    \item [28/07] \begin{itemize}
+        \item Realización de un nuevo logo.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{28.png}
+        \end{figure} 
+    \end{itemize}  
+\end{enumerate}
+
+\subsection{Agosto}
+
+\begin{enumerate}
+    \item [10/08] \begin{itemize}
+        \item Se ajustaron los dedos para tener una geometría más simple y se agregó un segundo camino para el hilo que abre el dedo.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.8\linewidth]{29.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [11/08] \begin{itemize}
+        \item Revisión del circuito esquemático: Se agregó un multiplexor en la entrada del amplificador para leer los canales que representan los grupos de dedos.
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.47\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{30.png}
+            \end{minipage}
+            \begin{minipage}{0.45\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{31.png}
+            \end{minipage}
+            \end{figure}
+    \end{itemize} 
+    \item [25/08] \begin{itemize}
+        \item Organización del PCB: se dividió en dos partes para que entre en el antebrazo más fácilmente.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{32.png}
+        \end{figure}
+        \item  Se cortaron placas de cobre para utilizarlas
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{33.png}
+        \end{figure}  
+    \end{itemize}
+    \item [26/08] \begin{itemize}
+        \item Revisión y optimización del código.
+    \end{itemize}  
+    \item [28/08] \begin{itemize}
+        \item Uso de la CNC para hacer la placa
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{34.png}
+        \end{figure} 
+    \end{itemize} 
+\end{enumerate}
+
+\subsection{Septiembre}
+
+\begin{enumerate}
+    \item [01/09] \begin{itemize}
+        \item Se modelo un prototipo de la mano y pulgar
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{35.png}
+        \end{figure}
+        \item   Se modificó el modelo de los dedos, ajustando la conexión entre estos, haciéndolos más cortos y agregando un tope para restringir su movimiento hacia atrás.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{36.png}
+        \end{figure}
+        \item Realización de placas extra por que las anteriores fallaron
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{37.png}
+        \end{figure}  
+    \end{itemize}
+     \item [02/09] \begin{itemize}
+        \item A lo largo de los días anteriores se probó el ADS1115 para familiarizarse más con este integrado.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.65\linewidth]{38.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [] \begin{itemize}
+        \item Se diseñó un segundo modelo de la mano, esta vez más bonito estéticamente y con caminos internos más simples que el anterior modelo.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.8\linewidth]{39.png}
+        \end{figure}  
+    \end{itemize}
+     \item [08/09] \begin{itemize}
+        \item Se utilizó la perforadora para agujerear una de las placas.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{40.png}
+        \end{figure}
+        \item Se modificaron los dedos solucionando un error crítico que ocasionaba que los dedos no se flexionen.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.3\linewidth]{41.png}
+        \end{figure}  
+        \item Se corrigió un error en el diseño de la placa relacionado con la conexión del multiplexor.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{42.png}
+        \end{figure} 
+    \end{itemize}
+    \item [09/09] \begin{itemize}
+        \item Se imprimieron dos segmentos de los dedos para comprobar su funcionamiento.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.45\linewidth]{43.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [14/09] \begin{itemize}
+        \item Se ajustó la conexión de los dedos haciéndolos más sueltos y se imprimió nuevamente.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.45\linewidth]{44.png}
+        \end{figure} 
+    \end{itemize} 
+    \item [15/09] \begin{itemize}
+        \item Se utilizó la CNC para hacer la placa corregida 
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{45.png}
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{46.png}
+            \end{minipage}
+            \end{figure}
+        \item Se probo el circuito y los electrodos sin la etapa de filtrado
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{47.png}
+        \end{figure}  
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{48.png}
+        \end{figure}
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{49.png}
+        \end{figure}    
+    \end{itemize}
+    \item [16/09] \begin{itemize}
+        \item Se agujereo la nueva placa.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{50.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [18/09] \begin{itemize}
+        \item Se investigó y realizó un video para las redes sociales 
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{51.png}
+        \end{figure}  
+    \end{itemize}
+     \item [24/09] \begin{itemize}
+        \item Se realizó un diseño preliminar del banner
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{52.png}
+        \end{figure}  
+    \end{itemize}
+     \item [29/09] \begin{itemize}
+        \item Se intentó soldar los componentes a la placa pero nos encontramos con un error con las huellas que lo imposibilito.
+        \item Se modeló la rueda que va conectada a los servos y que es responsable de mover los hilos, este modelo no se terminó usando pero lo importante es la conexión con los servos que si fue reutilizada.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{53.png}
+        \end{figure}  
+    \end{itemize} 
+\end{enumerate}
+
+\subsection{Octubre}
+
+\begin{enumerate}
+    \item [05/10] \begin{itemize}
+        \item Se modeló una cama de servos que no terminó siendo utilizada pero sirvió de base para el modelo final.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{54.png}
+        \end{figure} 
+        \item  Se imprimió la caja de servos de la cama de servos previamente mencionada para comprobar su buen funcionamiento.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.45\linewidth]{55.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [06/10] \begin{itemize}
+        \item Se utilizó el programa NI Multisim para ver el comportamiento de los amplificadores / filtros.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{56.png}
+        \end{figure}  
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{57.png}
+        \end{figure}  
+        \item Se investigó y planteo acerca de las baterías y como conectarlas al circuito.
+    \end{itemize} 
+    \item [09/10] \begin{itemize}
+        \item Se realizó de cero un fondo para el banner en Inkscape
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{58.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [13/10] \begin{itemize}
+        \item Se realizaron cambios al PCB para aprovechar de manera mas eficaz al circuito integrado TL084 
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{59.png}
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{60.png}
+            \end{minipage}
+            \end{figure}
+        \item Se agregó contenido al banner
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{61.png}
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{62.png}
+            \end{minipage}
+            \end{figure}
+    \end{itemize} 
+    \item [14/10] \begin{itemize}
+        \item Se configuró una nueva impresora que llegó a la escuela que permite impresiones de mejor calidad (material y precisión)
+        \item Se imprimió un dedo con la nueva impresora 
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{63.png}
+        \end{figure}  
+        \item Se imprimieron las cajas de los servos para el prototipo
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{64.png}
+        \end{figure}   
+    \end{itemize}
+    \item [19/10] \begin{itemize}
+        \item Se imprimieron los discos y se comprobó su tamaño para que no se falsearan bajo estrés.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{65.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [20/10] \begin{itemize}
+        \item Se cambió el modelo de los dedos y la mano, específicamente los topes
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{66.png}
+        \end{figure}  
+        \item Se utilizó la CNC para realizar la nueva placa y la agujereadora para agujerearla 
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{67.png} %SIX SEVEN JAJAJAJDJWANIDAIOHBAIHOFAHFUAIEOFEAJK
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{68.png}
+            \end{minipage}
+            \end{figure}
+    \end{itemize}
+    \item [21/10] \begin{itemize}
+        \item Se creó la página web del proyecto \newline
+        \href{https://proyecto-apolo2026.netlify.app/}{Pagina Web}
+        \item Se imprimieron el resto de los dedos y se comprobó su funcionamiento
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{69.png} % de este no digo nada
+        \end{figure}  
+    \end{itemize}
+    \item [22/10] \begin{itemize}
+        \item Se desoldó los componentes de la placa anterior y se soldaron en la nueva placa 
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{70.png}
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{71.png}
+            \end{minipage}
+            \end{figure}
+        \item Correcciones en la placa: Un error en la huella del ADC causa que los pines no coincidan y deba ser rehecha.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{72.png}
+        \end{figure}
+        \item  Avances de la placa: Se volvieron a soldar componentes sueltos y agujerear devuelta los agujeros de las borneras, las borneras resultaron ser 8 cuando se creía que eran 7 por lo que faltaba una bornera y agujerear sus pines. 
+    \end{itemize}
+    \item [23/10] \begin{itemize}
+        \item Avances en la placa: se agujereo y soldó la última bornera, al analizar el circuito se descubrió que los pines de alimentación del AD620 no estaban conectados a nada.
+        \item Modificación en los dedos y manos: se corrigió un error en la posición de 2 topes.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{73.png}
+        \end{figure}  
+    \end{itemize}
+    \item [27/10] \begin{itemize}
+        \item Armado de un guion para la presentación \newline       \href{https://docs.google.com/document/d/1fcezZLOzLkDd3fWqlPqPW2ucVvotYCYu5jcAfd6QR8w/edit?usp=sharing}{Documento}
+        \item Corrección en la placa de amplificación y filtrado: se corrigió el error de pines en el AD620.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{74.png}
+        \end{figure}
+        \item  Perforado con CNC de la placa corregida
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{75.png}
+        \end{figure}  
+    \end{itemize}
+    \item [28/10] \begin{itemize}
+        \item Se desoldó la placa anterior y se soldaron los componentes en la nueva placa
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{76.png}
+        \end{figure}  
+        \item Se imprimió los dedos corregidos y se comprobó su funcionamiento
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{77.png}
+        \end{figure}  
+    \end{itemize}
+    \item [29/10] \begin{itemize}
+        \item Creación del manual de usuario
+        \item Modelar nuevamente los discos: esta vez teniendo en cuenta que los servos solo giran 180° y la distancia que se tiene que tirar el cable para cerrar el dedo.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{78.png}
+        \end{figure}
+        \item   Se probaron varios diseños para el banner
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{79.png}
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{80.png}
+            \end{minipage}
+            \end{figure}
+    \end{itemize}
+    \item [30/10] \begin{itemize}
+        \item Se desoldaron nuevamente los componentes de la placa para probar el circuito en una protoboard y concluir que el AD620 se había quemado.
+        \item Se cambio el banner para contener un QR a la página web
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{81.png}
+        \end{figure}  
+    \end{itemize}        
+\end{enumerate}
+
+\subsection{Noviembre}
+\begin{enumerate}
+    \item [02/11] \begin{itemize}
+        \item Se cambió el modelo del disco para que pasen los cables más fácilmente y el encastre con el servo para poseer un mejor agarre.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{82.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [03/11] \begin{itemize}
+        \item Se ajustó el banner para cumplir con todos los requisitos
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{83.png}
+        \end{figure}
+        \item   Ajuste a la caja de servos: ahora que los discos son más grandes los servos requieren una mayor separación
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{84.png}
+        \end{figure}
+        \item Pruebas en protoboard previas a hacer la placa: los amplificadores funcionan correctamente.  
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{85.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [04/11] \begin{itemize}
+        \item Rehacer diseño de la placa de amplificación y filtrado: se corrigió el error de diseño y removió un filtro pasa alto debido a su redundancia.
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{86.png}
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{87.png}
+            \end{minipage}
+            \end{figure}
+        \item prueba de la placa: se probó la placa de amplificación y filtrado cambiando la ganancia de entrada, la mejor salida fue resultado de una resistencia de 470$\Omega$.
+    \end{itemize} 
+    \item [05/11] \begin{itemize}
+        \item Uso de CNC para una nueva placa de amplificación y filtrado
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{88.png}
+        \end{figure}
+        \item Luego de varias complicaciones con la impresora se imprimieron las cajas de los servos 
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{89.png}
+        \end{figure}
+        \item  Se modificó ligeramente los topes de la mano para hacerlos más duraderos.
+        \item Se utilizó nuevamente la CNC, esta vez por un error en la huella del conector molex
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{90.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [06/11] \begin{itemize}
+        \item Se desoldaron pines rotos y se reemplazaron por nuevos
+        \item Se rehízo nuevamente el PCB, basado en las pruebas anteriores e incluyendo el LM358 y protección con diodos 
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{91.png}
+        \end{figure}
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{92.png}
+        \end{figure}    
+    \end{itemize}
+    \item [13/11] \begin{itemize}
+        \item Se cambiaron los canales internos de la mano para ser más compactos y con menos giros bruscos.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{93.png}
+        \end{figure}
+        \item   Se rehicieron nuevamente las placas, esta vez por medio de ácido debido a complicaciones con la CNC.
+    \end{itemize}
+    \item [18/11] \begin{itemize}
+        \item Se modeló una forma de conectar la mano con el antebrazo
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{94.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [19/11] \begin{itemize}
+        \item A lo largo de los días anteriores se modelo e imprimió el brazo 3 veces antes de quedarnos sin tiempo para la muestra
+        \begin{figure}[H]
+            \centering
+        
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{95.png}
+            \end{minipage}
+            \begin{minipage}{0.4\textwidth}
+                \centering
+                \includegraphics[width=\textwidth]{96.png}
+            \end{minipage}
+            \end{figure}
+            \item Se modificó el código para incluir un sistema operativo en tiempo real y arreglar problemas en las herramientas de depuración.
+            \item Se modificaron los topes de los dedos para hacerlos más resistentes
+            \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{97.png}
+        \end{figure} 
+        \item  luego de hacer mediciones se rehízo la placa para eliminar ruido que afectaba las mediciones.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{98.png}
+        \end{figure}  
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{99.png}
+        \end{figure}  
+        \item Se diseñó una cama de servos pensada para el antebrazo
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{100.png}
+        \end{figure}  
+    \end{itemize} 
+    \item [21/11] \begin{itemize}
+        \item Se realizaron pruebas antes de la exposición: algunos caminos se encontraban puenteados y varios componentes se quemaron.
+        \begin{figure} [H]
+            \centering
+            \includegraphics[width=0.5\linewidth]{101.png}
+        \end{figure}  
+    \end{itemize}   
+\end{enumerate}
+
+
+
+
+
+
+
+% \item [] \begin{itemize}
+%         \item 
+%     \end{itemize} 
+
+% \begin{figure} [H]
+%             \centering
+%             \includegraphics[width=0.5\linewidth]{1.png}
+%         \end{figure}  
+
+% \begin{figure}[H]
+%             \centering
+        
+%             \begin{minipage}{0.4\textwidth}
+%                 \centering
+%                 \includegraphics[width=\textwidth]{9.png}
+%             \end{minipage}
+%             \begin{minipage}{0.4\textwidth}
+%                 \centering
+%                 \includegraphics[width=\textwidth]{10.png}
+%             \end{minipage}
+%             \end{figure}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\end{document}
