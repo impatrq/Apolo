@@ -1,0 +1,12 @@
+{
+  "name": "Carpeta_de_campo_Apolo__Copy___Copy_",
+  "main_doc": "main.tex",
+  "engine": "xetex",
+  "checkpoints": {
+    "mode": "engine_dependencies"
+  },
+  "color": "",
+  "kind": "",
+  "exports": [],
+  "hidden": false
+}
