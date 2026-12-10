@@ -1,0 +1,2050 @@
+{
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/pico-vscode.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/pico-vscode.cmake"
+		},
+		{
+			"path" : "pico_sdk_import.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/pico_sdk_init.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/pico_sdk_version.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/pico_utils.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/pico_pre_load_platform.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/generic_board.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/platforms/rp2040.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/pico_pre_load_toolchain.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/pico_arm_cortex_m0plus_gcc.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/pico_arm_gcc_common.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/pico_gcc_common.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/find_compiler.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/set_flags.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeSystem.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.4/CMakeSystem.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/pico_arm_cortex_m0plus_gcc.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/pico_arm_gcc_common.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/pico_gcc_common.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/find_compiler.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/preload/toolchains/util/set_flags.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeNinjaFindMake.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCompilerIdDetection.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ADSP-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMCC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/AppleClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Borland-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Bruce-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Compaq-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Cray-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/CrayClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Diab-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Embarcadero-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Fujitsu-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GHS-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/HP-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IAR-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Intel-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/LCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/MSVC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVHPC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVIDIA-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OrangeC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PGI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PathScale-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Renesas-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SCO-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SDCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SunPro-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TIClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Tasking-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Watcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XL-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XLClang-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/zOS-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ADSP-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMCC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/AppleClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Borland-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Bruce-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Compaq-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Cray-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/CrayClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Diab-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Embarcadero-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Fujitsu-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GHS-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/HP-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IAR-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Intel-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/LCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/MSVC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVHPC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVIDIA-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OrangeC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PGI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PathScale-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Renesas-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SCO-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SDCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SunPro-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TIClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Tasking-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Watcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XL-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XLClang-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/zOS-C-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.4/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCompilerIdDetection.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ADSP-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMCC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/AppleClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Borland-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Cray-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/CrayClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Diab-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Embarcadero-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Fujitsu-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GHS-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/HP-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IAR-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Intel-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/MSVC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVHPC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVIDIA-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OrangeC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PGI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PathScale-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Renesas-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SCO-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TIClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Tasking-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Watcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XL-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ADSP-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMCC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/ARMClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/AppleClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Borland-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Clang-DetermineCompilerInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Cray-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/CrayClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Diab-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Embarcadero-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Fujitsu-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GHS-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/HP-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IAR-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Intel-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/MSVC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVHPC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/NVIDIA-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/OrangeC-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PGI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/PathScale-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Renesas-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SCO-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TI-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/TIClang-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Tasking-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/Watcom-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XL-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCXXCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.4/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCompilerIdDetection.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeASMCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.4/CMakeASMCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/Platform/PICO.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/Platform/PICO.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeParseImplicitIncludeInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeParseImplicitLinkInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeParseLibraryArchitecture.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCCompilerABI.c"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompilerSupport.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/FeatureTesting.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.4/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeInspectCLinker.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCCompiler.cmake.in"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/cmake/Platform/PICO.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Platform/WindowsPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeParseImplicitIncludeInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeParseImplicitLinkInfo.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeParseLibraryArchitecture.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeTestCompilerCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeDetermineCompilerSupport.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/FeatureTesting.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-CXX-CXXImportStd.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCXXCompiler.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.3.4/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeInspectCXXLinker.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeCXXCompiler.cmake.in"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeASMInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeTestASMCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeASMLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CMakeInspectASMLinker.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakeASMCompiler.cmake.in"
+		},
+		{
+			"path" : "FreeRTOS_Kernel_import.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/test/sync_interop_test/FreeRTOS_Kernel_import.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FetchContent.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/ExternalProject/shared_internal_commands.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/picotool/2.3.1/picotool/picotoolConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/picotool/2.3.1/picotool/picotoolConfig.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/picotool/2.3.1/picotool/picotoolTargets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/picotool/2.3.1/picotool/picotoolTargets-release.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/pico_sdk_init.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_base_headers/generate_config_header.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_base_headers/include/pico/version.h.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/tools/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/cmake/rp2_common.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/cmake/on_device.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040/hardware_regs/include/hardware/regs/dreq.h"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040/hardware_regs/include/hardware/regs/intctrl.h"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/boot_picobin_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/boot_picoboot_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/boot_uf2_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_base_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_usb_reset_interface_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_bit_ops_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_binary_info/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_divider_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_sync/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_time/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_util/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/pico_stdlib_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/common/hardware_claim/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040/pico_platform/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040/hardware_regs/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040/hardware_structs/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040/boot_stage2/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FindPython3.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FindPython/Support.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_base/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_adc/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_boot_lock/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_clocks/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_divider/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_dma/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_exception/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_flash/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_gpio/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_i2c/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_interp/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_irq/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_pio/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_pll/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_pwm/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_resets/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_rosc/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_rtc/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_spi/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_sync/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_sync_spin_lock/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_ticks/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_timer/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_uart/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_vreg/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_watchdog/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_xip_cache/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/hardware_xosc/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/boot_bootrom_headers/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_platform_common/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_platform_compiler/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_platform_sections/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_platform_panic/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_aon_timer/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_bootrom/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_bootsel_via_double_reset/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_multicore/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_unique_id/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_atomic/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_bit_ops/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_divider/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_double/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_int64_ops/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_flash/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_float/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_low_power/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_mem_ops/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_malloc/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_printf/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_rand/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_thread_local/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_stdio_semihosting/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_stdio_uart/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_stdio_rtt/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/cmsis/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/tinyusb/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/lib/tinyusb/hw/bsp/family_support.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/CMakePrintHelpers.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/lib/tinyusb/hw/bsp/rp2040/family.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/lib/tinyusb/hw/bsp/rp2040/boards/pico_sdk/board.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/lib/tinyusb/hw/bsp/rp2040/pico_sdk_import.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/pico_sdk_init.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_stdio_usb/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_usb_reset/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_i2c_slave/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_async_context/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_btstack/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_cyw43_driver/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmConfig.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmTargets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmTargets-release.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_cyw43_driver/cybt_shared_bus/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_mbedtls/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_lwip/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_lwip/tools/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_cyw43_arch/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_time_adapter/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_crt0/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_clib_interface/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_cxx_options/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_standard_binary_info/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_standard_link/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_standard_link/pico_flash_region.template.ld"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_standard_link/pico_psram_region.template.ld"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2040/pico_platform/memmap_default.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_fix/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_status_led/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmConfigVersion.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmConfig.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmTargets.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/tools/2.3.1/pioasm/pioasmTargets-release.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_runtime_init/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_runtime/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_stdio/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_stdlib/CMakeLists.txt"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/docs/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FindDoxygen.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/cmake/v4.3.4/share/cmake-4.3/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"path" : "FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040/CMakeLists.txt"
+		},
+		{
+			"path" : "FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040/pico_sdk_import.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/pico_sdk_init.cmake"
+		},
+		{
+			"path" : "FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040/library.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "C:/Users/renzo/apolo2/build",
+		"source" : "C:/Users/renzo/apolo2"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

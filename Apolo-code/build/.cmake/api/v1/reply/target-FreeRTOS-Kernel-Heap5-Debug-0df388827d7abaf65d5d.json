@@ -1,0 +1,92 @@
+{
+	"abstract" : true,
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040/library.cmake",
+			"FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 31,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 70,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 72,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "FreeRTOS-Kernel-Heap5::@c40e125167e913637b72",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "FreeRTOS-Kernel::@c40e125167e913637b72"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "FreeRTOS-Kernel::@c40e125167e913637b72"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "FreeRTOS-Kernel/portable/MemMang/heap_5.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "FreeRTOS-Kernel-Heap5",
+	"paths" : 
+	{
+		"build" : "FREERTOS_KERNEL",
+		"source" : "FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}
