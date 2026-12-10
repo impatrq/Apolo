@@ -1,0 +1,175 @@
+{
+	"abstract" : true,
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"pico_add_library",
+			"target_link_libraries",
+			"pico_mirrored_target_link_libraries"
+		],
+		"files" : 
+		[
+			"C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/CMakeLists.txt",
+			"C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_low_power/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 1,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 111,
+				"parent" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 11,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 3
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "pico_low_power_headers::@1d3a92d146eee19c7fc1",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "hardware_clocks_headers::@252b8e5380721ae85cc3"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_rosc_headers::@0979500de55c13be671f"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "hardware_xosc_headers::@1b79692a888f9c5e3d4b"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "hardware_irq_headers::@381ff19abb5cef8d2924"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "hardware_timer_headers::@f60a61f0194575541685"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "pico_aon_timer_headers::@ca89fbf7ca781a92dbd7"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "hardware_uart_headers::@6760ac481d50fbd80aa4"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "pico_stdio_headers::@d2414feb1b3aa36aaee4"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "hardware_clocks_headers::@252b8e5380721ae85cc3"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_rosc_headers::@0979500de55c13be671f"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "hardware_xosc_headers::@1b79692a888f9c5e3d4b"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "hardware_irq_headers::@381ff19abb5cef8d2924"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "hardware_timer_headers::@f60a61f0194575541685"
+		},
+		{
+			"backtrace" : 9,
+			"id" : "pico_aon_timer_headers::@ca89fbf7ca781a92dbd7"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "hardware_uart_headers::@6760ac481d50fbd80aa4"
+		},
+		{
+			"backtrace" : 11,
+			"id" : "pico_stdio_headers::@d2414feb1b3aa36aaee4"
+		}
+	],
+	"name" : "pico_low_power_headers",
+	"paths" : 
+	{
+		"build" : "pico-sdk/src/rp2_common/pico_low_power",
+		"source" : "C:/Users/renzo/.pico-sdk/sdk/2.3.1/src/rp2_common/pico_low_power"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

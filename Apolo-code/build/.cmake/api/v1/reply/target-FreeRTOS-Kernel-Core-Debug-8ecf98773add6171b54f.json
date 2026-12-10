@@ -1,0 +1,101 @@
+{
+	"abstract" : true,
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include"
+		],
+		"files" : 
+		[
+			"FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040/library.cmake",
+			"FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 31,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 7,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "FreeRTOS-Kernel-Core::@c40e125167e913637b72",
+	"interfaceSources" : 
+	[
+		{
+			"path" : "FreeRTOS-Kernel/croutine.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "FreeRTOS-Kernel/event_groups.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "FreeRTOS-Kernel/list.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "FreeRTOS-Kernel/queue.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "FreeRTOS-Kernel/stream_buffer.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "FreeRTOS-Kernel/tasks.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "FreeRTOS-Kernel/timers.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "FreeRTOS-Kernel-Core",
+	"paths" : 
+	{
+		"build" : "FREERTOS_KERNEL",
+		"source" : "FreeRTOS-Kernel/portable/ThirdParty/GCC/RP2040"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}
